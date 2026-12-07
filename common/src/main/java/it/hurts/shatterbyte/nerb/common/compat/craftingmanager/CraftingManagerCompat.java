@@ -28,7 +28,7 @@ public class CraftingManagerCompat {
     }
 
     public static void setupCommon(Predicate<String> isModLoaded) {
-        if (isModLoaded.test("jei"))
+        if (isModLoaded.test("jei") && !isModLoaded.test("toomanyrecipeviewers"))
             ENTRIES.put("jei", new JEIEntry());
 
         if (isModLoaded.test("roughlyenoughitems"))
